@@ -2,11 +2,15 @@
 
 ## 📚 Contexto do Repositório
 
-Este repositório é dedicado ao **Módulo 13 - Inteligência Artificial** do programa **IT Sessions 2026**, um treinamento anual promocionado pelo **Banco BTG Pactual** aos seus colaboradores.
+Este repositório é dedicado ao **Módulo 13 - Inteligência Artificial** do programa **IT Sessions 2026**, um treinamento anual promovido pelo **Grupo BTG Pactual** aos seus colaboradores.
 
 ### Sobre o Programa IT Sessions 2026
 
-O **IT Sessions** funciona como uma pós-graduação corporativa, abrangendo todos os setores do banco e as tecnologias que utilizam. O programa é estruturado de forma abrangente, cobrindo desde infraestrutura e desenvolvimento até arquitetura de sistemas e, especialmente neste ano, dedicando atenção estratégica às **Inteligências Artificiais Generativas** — um dos tópicos mais relevantes do momento no universo de Tecnologia da Informação.
+
+O **IT Sessions 2026** atua como uma pós-graduação corporativa voltada ao desenvolvimento técnico dos colaboradores do Grupo BTG Pactual. Com uma abordagem abrangente, o programa contempla todos os setores do Banco e suas respectivas tecnologias, cobrindo temas que vão desde infraestrutura e desenvolvimento até arquitetura de sistemas — com destaque estratégico, nesta edição, para as **Inteligências Artificiais Generativas**, um dos tópicos mais relevantes da atualidade no universo de Tecnologia da Informação.
+
+Os módulos são ministrados por profissionais seniores que são referência em suas áreas de atuação no Banco. Realizado em formato on-line e disponível no **BTG Campus**, o programa combina conteúdo técnico aprofundado, *cases* ao vivo e aulas complementares, promovendo a integração entre as equipes e oferecendo um espaço dedicado para sanar dúvidas.
+
 
 ### Propósito deste Repositório
 
